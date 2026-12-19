@@ -1,0 +1,86 @@
+body {
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.contenedor {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    width: 80%;
+    max-width: 400px;
+    box-shadow: 0 5px 20px #a52a2a;
+    position: relative;
+}
+
+h1 {
+    color: #e60073;
+}
+
+h2 {
+    color: #cc0066;
+}
+
+p {
+    font-size: 17px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.corazon {
+    font-size: 65px;
+    animation: latir 1s infinite;
+}
+
+@keyframes latir {
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+button {
+    background: #ff3385;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #cc0066;
+}
+
+.oculto {
+    display: none;
+}
+
+#respuesta {
+    color: #e60073;
+    font-weight: bold;
+}
+
+.lluvia {
+    position: fixed;
+    top: -30px;
+    font-size: 25px;
+    animation: caer 4s linear forwards;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
